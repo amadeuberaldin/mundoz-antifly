@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mundoz_antifly",
+  "version": "${version}",
+  "name": "MundoZ AntiFly",
+  "description": "Server-side anti fly and illegal movement detector for MundoZ.",
+  "authors": ["Amadeu"],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "environment": "server",
+  "entrypoints": {
+    "main": [
+      "com.amadeu.mundozantifly.MundoZAntiFlyMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "26.2",
+    "fabric-api": "*"
+  }
+}
